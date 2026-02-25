@@ -1,0 +1,9 @@
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+data_raw/
+data_processed/
+outputs/
+.DS_Store
